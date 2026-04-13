@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Farhat Nutrition — Tesnim Farhat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- CSS LINK -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<!-- ══ NAV ══════════════════════════════════════════════ -->
+<nav id="nav">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo">
+      <div class="logo-mark">
+        <svg viewBox="0 0 24 24"><path d="M12 2C7 2 4 6.5 4 10c0 5 4 8 8 10 4-2 8-5 8-10 0-3.5-3-8-8-8z"/></svg>
+      </div>
+      <span data-i="logo">Farhat Nutrition</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#hero" data-i="nav.home">Accueil</a>
+      <a href="#about" data-i="nav.about">À propos</a>
+      <a href="#services" data-i="nav.services">Services</a>
+      <a href="#contact" data-i="nav.contact">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="lang-btn active" onclick="setLang('fr')">FR</button>
+      <button class="lang-btn" onclick="setLang('en')">EN</button>
+      <button class="lang-btn" onclick="setLang('ar')">AR</button>
+      <button class="icon-btn" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">
+        <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="btn btn-primary btn-nav-book" onclick="scrollToBooking()" data-i="nav.book">Prendre RDV</button>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#hero" onclick="toggleMenu()" data-i="nav.home">Accueil</a>
+  <a href="#about" onclick="toggleMenu()" data-i="nav.about">À propos</a>
+  <a href="#services" onclick="toggleMenu()" data-i="nav.services">Services</a>
+  <a href="#contact" onclick="toggleMenu()" data-i="nav.contact">Contact</a>
+  <a href="#booking" onclick="toggleMenu()" data-i="nav.book">Prendre RDV</a>
+  <div style="display:flex;gap:10px;margin-top:20px">
+    <button class="lang-btn active" onclick="setLang('fr');toggleMenu()">FR</button>
+    <button class="lang-btn" onclick="setLang('en');toggleMenu()">EN</button>
+    <button class="lang-btn" onclick="setLang('ar');toggleMenu()">AR</button>
+  </div>
+</div>
+
+<!-- ══ HERO ══════════════════════════════════════════════ -->
+<section id="hero" class="container">
+  <div class="hero-bg">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+  </div>
+
+  <div class="hero-content reveal-l">
+    <div class="hero-badge"><span data-i="hero.badge">Nutritionniste – Diététicienne</span></div>
+    <h1 class="hero-title"><span data-i="hero.title.line1">Découvrez des soins</span><br><em data-i="hero.title.line2">nutritionnels adaptés</em></h1>
+    <p class="hero-desc" data-i="hero.desc">Des consultations personnalisées alliant science et bienveillance pour vous accompagner vers vos objectifs de santé — sans régimes restrictifs.</p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" onclick="scrollToBooking()"><span data-i="hero.cta1">Prendre rendez-vous</span> →</button>
+      <a href="#about" class="btn btn-outline" data-i="hero.cta2">En savoir plus</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">Master</span><span class="stat-label" data-i="stat.degree">Sciences de la Nutrition</span></div>
+      <div class="stat"><span class="stat-num">INNTA</span><span class="stat-label" data-i="stat.hospital">Expérience clinique</span></div>
+      <div class="stat"><span class="stat-num">2+</span><span class="stat-label" data-i="stat.pub">Publications</span></div>
+    </div>
+  </div>
+
+  <div class="hero-visual reveal-r">
+    <div class="hero-img-wrap">
+      <div class="floating-badge top-left">
+        <div class="badge-icon">🎓</div>
+        <div class="badge-text">
+          <strong data-i="badge.master">Master UTM–ESSTST</strong>
+          <span data-i="badge.nutrition">Nutrition Sciences</span>
+        </div>
+      </div>
+      <div class="hero-img-frame">
+        <div class="hero-img-placeholder">
+        <img src="assets/nutritionistV2.png" alt="Doctor / Nutritionist">
+          <div class="hero-shape"></div>
+          <div class="hero-shape2"></div>
+            <div class="hero-name-card">
+            <h3>Tesnim Farhat</h3>
+            <p data-i="hero.badge">Nutritionniste – Diététicienne</p>
+          </div>
+        </div>
+      </div>
+      <div class="floating-badge bottom-right">
+        <div class="badge-icon">⭐</div>
+        <div class="badge-text">
+          <strong data-i="badge.online">En ligne & cabinet</strong>
+          <span data-i="badge.consult">Consultations disponibles</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ═════════════════════════════════════════════ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col reveal-l">
+        <div class="about-img-frame">
+          <div class="about-img-placeholder">
+            <img src="assets/nutritionist.png" alt="Doctor / Nutritionist">
+            <p style="font-size:.85rem;color:var(--txt3);text-align:center;padding:0 24px 24px" data-i="about.img.caption">Tesnim Farhat — Diététicienne clinicienne</p>
+          </div>
+        </div>
+        <div class="about-badge-float">
+          <div style="font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--txt3);margin-bottom:4px" data-i="about.float.pub">Publications scientifiques</div>
+          <div style="font-size:.92rem;font-weight:600;color:var(--txt)">Endocrine Abstracts 2024</div>
+          <div style="font-size:.75rem;color:var(--p);margin-top:3px" data-i="about.float.doi">DOI: 10.1530/endoabs.99</div>
+        </div>
+      </div>
+
+      <div class="about-content reveal-r">
+        <div class="tag" data-i="about.tag">Mon parcours</div>
+        <h2 class="about-title"><span data-i="about.title1">Tesnim Farhat,</span><br><em data-i="about.title2">diététicienne clinicienne</em></h2>
+        <p class="about-text" data-i="about.p1">Diététicienne clinicienne diplômée d'un Master en Sciences de la Nutrition (UTM – ESSTST), j'ai acquis une solide expérience en nutrition clinique hospitalière à l'INNTA et dans plusieurs grands CHU de Tunisie.</p>
+        <p class="about-text" data-i="about.p2">Mon approche est fondée sur des données probantes, centrée sur chaque patient et leurs besoins réels — obésité, maladies respiratoires, troubles digestifs, maladies chroniques.</p>
+        <div class="credentials">
+          <div class="cred-item">
+            <div class="cred-icon">🎓</div>
+            <div class="cred-text"><strong data-i="cred.degree">Master en Nutrition</strong><span>UTM – ESSTST</span></div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-icon">🏥</div>
+            <div class="cred-text"><strong data-i="cred.innta">INNTA</strong><span data-i="cred.innta.sub">Expérience clinique</span></div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-icon">📋</div>
+            <div class="cred-text"><strong data-i="cred.hospital">Hôpitaux universitaires</strong><span data-i="cred.hospital.sub">Tunisie</span></div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-icon">📄</div>
+            <div class="cred-text"><strong data-i="cred.pub">2 publications</strong><span>Endocrine Abstracts</span></div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary" data-i="about.cta">Prendre contact →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══════════════════════════════════════════ -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="tag" data-i="services.tag">Services</div>
+      <h2 class="section-title" data-i="services.title">Des soins adaptés<br><em>à chaque patient</em></h2>
+      <p class="section-subtitle center" data-i="services.sub">Une prise en charge nutritionnelle complète, fondée sur des bases scientifiques et personnalisée à vos besoins réels.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M12 2a5 5 0 110 10A5 5 0 0112 2zm0 12c5.33 0 8 2.67 8 4v2H4v-2c0-1.33 2.67-4 8-4z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s1.title">Consultation initiale</h3>
+        <p class="service-desc" data-i="s1.desc">Évaluation complète de votre état nutritionnel, bilan anthropométrique, analyse des habitudes alimentaires et définition d'un plan personnalisé.</p>
+        <div class="service-tags"><span class="service-tag" data-i="s1.t1">Bilan complet</span><span class="service-tag" data-i="s1.t2">Personnalisé</span><span class="service-tag" data-i="s1.t3">En ligne & cabinet</span></div>
+      </div>
+      <div class="service-card reveal" style="transition-delay:.08s">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s2.title">Plans alimentaires</h3>
+        <p class="service-desc" data-i="s2.desc">Menus hebdomadaires équilibrés adaptés à vos préférences, allergies et contraintes culturelles ou médicales.</p>
+        <div class="service-tags"><span class="service-tag" data-i="s2.t1">Menus hebdo</span><span class="service-tag" data-i="s2.t2">Recettes incluses</span></div>
+      </div>
+      <div class="service-card reveal" style="transition-delay:.16s">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s3.title">Gestion du poids</h3>
+        <p class="service-desc" data-i="s3.desc">Programme scientifique de perte ou prise de poids adapté à votre métabolisme, sans régimes restrictifs ni privation.</p>
+        <div class="service-tags"><span class="service-tag" data-i="s3.t1">Sans privation</span><span class="service-tag" data-i="s3.t2">Durable</span></div>
+      </div>
+      <div class="service-card reveal" style="transition-delay:.08s">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53L12 21.35z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s4.title">Nutrition thérapeutique</h3>
+        <p class="service-desc" data-i="s4.desc">Prise en charge des maladies chroniques : diabète, maladies cardiovasculaires, troubles digestifs, affections rénales.</p>
+        <div class="service-tags"><span class="service-tag">Diabète</span><span class="service-tag" data-i="s4.t2">Cardiaque</span><span class="service-tag" data-i="s4.t3">Digestif</span></div>
+      </div>
+      <div class="service-card reveal" style="transition-delay:.16s">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s5.title">Suivi régulier</h3>
+        <p class="service-desc" data-i="s5.desc">Sessions de suivi pour évaluer vos progrès, ajuster le plan alimentaire et maintenir votre motivation sur la durée.</p>
+        <div class="service-tags"><span class="service-tag" data-i="s5.t1">Bilan de progression</span><span class="service-tag" data-i="s5.t2">Ajustements</span></div>
+      </div>
+      <div class="service-card reveal" style="transition-delay:.24s">
+        <div class="service-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--p)"><path d="M12 2L9 9H2l5.5 4-2 7L12 16l6.5 4-2-7L22 9h-7L12 2z"/></svg>
+        </div>
+        <h3 class="service-title" data-i="s6.title">Nutrition sportive</h3>
+        <p class="service-desc" data-i="s6.desc">Optimisation des performances sportives grâce à une alimentation stratégique avant, pendant et après l'effort.</p>
+        <div class="service-tags"><span class="service-tag" data-i="s6.t1">Performance</span><span class="service-tag" data-i="s6.t2">Récupération</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ════════════════════════════════════════════ -->
+<section id="process" class="section-sm">
+  <div class="container process-inner">
+    <div class="process-header reveal">
+      <h2 data-i="process.title">Comment se déroule un rendez-vous ?</h2>
+      <p data-i="process.sub">Simple, rapide et entièrement à votre convenance.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal" style="transition-delay:0s">
+        <div class="step-num">1</div>
+        <h3 class="step-title" data-i="p1.title">Remplissez le formulaire</h3>
+        <p class="step-desc" data-i="p1.desc">Choisissez votre type de consultation (en ligne ou au cabinet), indiquez vos disponibilités et vos informations personnelles.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.12s">
+        <div class="step-num">2</div>
+        <h3 class="step-title" data-i="p2.title">Envoi par email</h3>
+        <p class="step-desc" data-i="p2.desc">Votre demande de rendez-vous est envoyée directement à la nutritionniste via votre client email — tout est pré-rempli.</p>
+      </div>
+      <div class="step reveal" style="transition-delay:.24s">
+        <div class="step-num">3</div>
+        <h3 class="step-title" data-i="p3.title">Confirmation & suivi</h3>
+        <p class="step-desc" data-i="p3.desc">Tesnim vous contacte pour confirmer votre rendez-vous et préparer votre prise en charge personnalisée.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══════════════════════════════════════ -->
+<section id="testimonials" class="section">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:16px">
+      <div class="tag" data-i="testi.tag">Témoignages</div>
+      <h2 class="section-title" style="margin-top:14px" data-i="testi.title">Ce que disent mes patients</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text" data-i="testi1">Une prise en charge vraiment personnalisée. Tesnim a su comprendre mes contraintes et m'a proposé un plan réaliste que j'ai pu tenir sur la durée.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">S.B</div>
+          <div><div class="author-name">Sarra B.</div><div class="author-info" data-i="testi.patient">Patiente</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="transition-delay:.1s">
+        <div class="stars">★★★★★</div>
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text" data-i="testi2">Professionnelle, à l'écoute et scientifiquement rigoureuse. Mon suivi nutritionnel post-opératoire a été remarquable. Je la recommande sans hésiter.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A.K</div>
+          <div><div class="author-name">Ahmed K.</div><div class="author-info" data-i="testi.patient">Patient</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="transition-delay:.2s">
+        <div class="stars">★★★★★</div>
+        <span class="quote-mark">"</span>
+        <p class="testimonial-text" data-i="testi3">Grâce à Tesnim, j'ai pu stabiliser mon diabète grâce à l'alimentation — sans médicaments supplémentaires. Un suivi exceptionnel et très humain.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">L.M</div>
+          <div><div class="author-name">Lina M.</div><div class="author-info" data-i="testi.patient">Patiente</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ════════════════════════════════════════════ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:52px">
+      <div class="tag" data-i="contact.tag">Contact</div>
+      <h2 class="section-title" style="margin-top:14px" data-i="contact.title">Parlons de votre santé</h2>
+      <p class="section-subtitle center" data-i="contact.sub">Une question ? Un besoin ? Je suis disponible pour vous répondre dans les 24h.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-card reveal-l">
+        <h3 data-i="contact.info.title">Coordonnées</h3>
+        <p data-i="contact.info.sub">N'hésitez pas à me contacter — je réponds généralement sous 24 heures.</p>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div><div class="contact-label" data-i="ci.email">Email</div><div class="contact-value"><a href="mailto:nutritionnistefarhattesnim@gmail.com">nutritionnistefarhattesnim@gmail.com</a></div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div><div class="contact-label" data-i="ci.phone">Téléphone</div><div class="contact-value"><a href="tel:+21652849987">+216 52 849 987</a></div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div><div class="contact-label" data-i="ci.loc">Lieu</div><div class="contact-value" data-i="ci.loc.val">Tunisie — Consultations en ligne disponibles</div></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div><div class="contact-label" data-i="ci.hours">Horaires</div><div class="contact-value" data-i="ci.hours.val">Lun–Ven : 9h – 18h</div></div>
+        </div>
+        <div class="rdv-promo">
+          <h4 data-i="rdv.promo.title">Prêt(e) à commencer ?</h4>
+          <p data-i="rdv.promo.desc">Prenez rendez-vous dès maintenant et faites le premier pas vers une meilleure santé.</p>
+          <button class="btn btn-white" onclick="scrollToBooking()"><span data-i="rdv.promo.btn">Prendre RDV</span> →</button>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap reveal-r">
+        <h3 data-i="cform.title">Envoyer un message</h3>
+        <form id="contact-form" onsubmit="submitContact(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i="cf.fname">Prénom</label>
+              <input type="text" id="cf-fname" required placeholder="Votre prénom"/>
+            </div>
+            <div class="form-group">
+              <label data-i="cf.lname">Nom</label>
+              <input type="text" id="cf-lname" required placeholder="Votre nom"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i="cf.email">Email</label>
+            <input type="email" id="cf-email" required placeholder="vous@exemple.com"/>
+          </div>
+          <div class="form-group">
+            <label data-i="cf.subject">Sujet</label>
+            <input type="text" id="cf-subject" required placeholder="Comment puis-je vous aider ?"/>
+          </div>
+          <div class="form-group">
+            <label data-i="cf.msg">Message</label>
+            <textarea id="cf-message" required placeholder="Décrivez vos objectifs et questions..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+            <span data-i="cf.submit">Envoyer le message</span> →
+          </button>
+          <p style="font-size:.75rem;color:var(--txt3);text-align:center;margin-top:10px" data-i="cf.note">Votre client email s'ouvrira avec le message pré-rempli.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BOOKING ════════════════════════════════════════════ -->
+<section id="booking" class="section">
+  <div class="container">
+    <div class="booking-intro reveal">
+      <div class="tag" data-i="booking.tag">Rendez-vous</div>
+      <h2 class="section-title" data-i="booking.title">Demander un rendez-vous</h2>
+      <p class="section-subtitle center" data-i="booking.sub">Remplissez le formulaire — votre demande sera envoyée directement à la nutritionniste par email.</p>
+    </div>
+
+    <div class="booking-form-wrap reveal">
+      <form id="booking-form" onsubmit="submitBooking(event)">
+
+        <!-- STEP 1: Type -->
+        <div class="form-section">
+          <div class="form-section-header">
+            <div class="form-step-num">1</div>
+            <h3 data-i="bk.type.title">Type de consultation</h3>
+          </div>
+          <div class="type-grid">
+            <label class="type-card selected" id="type-online" onclick="selectType('online')">
+              <input type="radio" name="consult-type" value="online" checked/>
+              <div class="type-icon">💻</div>
+              <div class="type-text"><strong data-i="bk.online">En ligne</strong><span data-i="bk.online.sub">Vidéo depuis chez vous</span></div>
+            </label>
+            <label class="type-card" id="type-presential" onclick="selectType('presential')">
+              <input type="radio" name="consult-type" value="presential"/>
+              <div class="type-icon">🏥</div>
+              <div class="type-text"><strong data-i="bk.presential">Au cabinet</strong><span data-i="bk.presential.sub">Consultation en présentiel</span></div>
+            </label>
+          </div>
+        </div>
+
+        <!-- STEP 2: Personal info -->
+        <div class="form-section">
+          <div class="form-section-header">
+            <div class="form-step-num">2</div>
+            <h3 data-i="bk.info.title">Vos informations</h3>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i="bk.fname">Prénom *</label>
+              <input type="text" id="bk-fname" required placeholder="Prénom"/>
+            </div>
+            <div class="form-group">
+              <label data-i="bk.lname">Nom *</label>
+              <input type="text" id="bk-lname" required placeholder="Nom"/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i="bk.age">Âge *</label>
+              <input type="number" id="bk-age" required min="1" max="120" placeholder="25"/>
+            </div>
+            <div class="form-group">
+              <label data-i="bk.sex">Sexe *</label>
+              <div class="sex-row">
+                <button type="button" class="sex-btn selected" id="sex-f" onclick="selectSex('female')" data-i="bk.female">Femme</button>
+                <button type="button" class="sex-btn" id="sex-m" onclick="selectSex('male')" data-i="bk.male">Homme</button>
+              </div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i="bk.email">Email *</label>
+              <input type="email" id="bk-email" required placeholder="vous@exemple.com"/>
+            </div>
+            <div class="form-group">
+              <label data-i="bk.phone">Téléphone (optionnel)</label>
+              <input type="tel" id="bk-phone" placeholder="+216 52 849 987"/>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Slots -->
+        <div class="form-section">
+          <div class="form-section-header">
+            <div class="form-step-num">3</div>
+            <h3 data-i="bk.slots.title">Vos disponibilités — 3 créneaux suggérés</h3>
+          </div>
+          <p style="font-size:.85rem;color:var(--txt2);margin-bottom:16px" data-i="bk.slots.sub">Proposez 3 dates et heures où vous êtes disponible. La nutritionniste choisira celle qui lui convient le mieux.</p>
+          <div class="slots-list">
+            <div class="slot-row"><div class="slot-num">1</div><input type="date" id="slot1-date" min=""/><input type="time" id="slot1-time"/></div>
+            <div class="slot-row"><div class="slot-num">2</div><input type="date" id="slot2-date" min=""/><input type="time" id="slot2-time"/></div>
+            <div class="slot-row"><div class="slot-num">3</div><input type="date" id="slot3-date" min=""/><input type="time" id="slot3-time"/></div>
+          </div>
+        </div>
+
+        <!-- STEP 4: Notes -->
+        <div class="form-section">
+          <div class="form-section-header">
+            <div class="form-step-num inactive">4</div>
+            <h3 data-i="bk.notes.title">Informations supplémentaires (optionnel)</h3>
+          </div>
+          <div class="form-group" style="margin:0">
+            <textarea id="bk-notes" rows="4" placeholder="Objectifs de santé, antécédents médicaux, allergies alimentaires..." data-i-placeholder="bk.notes.ph"></textarea>
+          </div>
+        </div>
+
+        <div class="submit-area">
+          <button type="submit" class="btn btn-primary" style="font-size:1rem;padding:16px 40px">
+            <span data-i="bk.submit">Envoyer la demande de RDV</span> →
+          </button>
+          <p class="submit-note" data-i="bk.submit.note">Un email s'ouvrira avec toutes vos informations pré-remplies. Il vous suffira de l'envoyer.</p>
+        </div>
+      </form>
+
+      <div class="success-msg" id="booking-success">
+        <div class="success-icon">✅</div>
+        <h3 data-i="bk.success.title">Demande envoyée !</h3>
+        <p data-i="bk.success.desc">Votre client email s'est ouvert avec la demande pré-remplie. Tesnim vous répondra prochainement pour confirmer votre rendez-vous.</p>
+        <button class="btn btn-primary" onclick="resetBooking()" data-i="bk.success.btn">Faire une nouvelle demande</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Farhat Nutrition</h3>
+        <p data-i="footer.tagline">Votre partenaire pour une alimentation saine, équilibrée et durable.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i="footer.nav">Navigation</h4>
+        <ul>
+          <li><a href="#hero" data-i="nav.home">Accueil</a></li>
+          <li><a href="#about" data-i="nav.about">À propos</a></li>
+          <li><a href="#services" data-i="nav.services">Services</a></li>
+          <li><a href="#contact" data-i="nav.contact">Contact</a></li>
+          <li><a href="#booking" data-i="nav.book">Prendre RDV</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i="footer.services">Services</h4>
+        <ul>
+          <li><a href="#services" data-i="s1.title">Consultation initiale</a></li>
+          <li><a href="#services" data-i="s2.title">Plans alimentaires</a></li>
+          <li><a href="#services" data-i="s3.title">Gestion du poids</a></li>
+          <li><a href="#services" data-i="s4.title">Nutrition thérapeutique</a></li>
+          <li><a href="#services" data-i="s6.title">Nutrition sportive</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i="footer.contact.h">Contact</h4>
+        <div class="footer-contact-item">
+          <span>✉</span>
+          <a href="mailto:nutritionnistefarhattesnim@gmail.com">nutritionnistefarhattesnim<br>@gmail.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <span>📞</span>
+          <a href="tel:+21652849987">+216 52 849 987</a>
+        </div>
+        <div class="footer-contact-item">
+          <span>📍</span>
+          <span data-i="ci.loc.val">Tunisie — En ligne disponible</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Farhat Nutrition — Tesnim Farhat. <span data-i="footer.rights">Tous droits réservés.</span></p>
+      <p data-i="footer.love">Fait avec ❤ pour votre santé.</p>
+    </div>
+  </div>
+</footer>
+
+  <!-- JS LINK -->
+  <script src="js/main.js"></script>
+</body>
+</html>
